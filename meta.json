@@ -1,0 +1,129 @@
+{
+ "id": "w249",
+ "repo": "tokisho-rinranteijo",
+ "repository": "https://github.com/boku-kai/tokisho-rinranteijo",
+ "title": "董其昌 臨蘭亭序",
+ "writer": "董其昌",
+ "script": "行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/853277",
+   "title": "蘭亭帖",
+   "year": 1879,
+   "source": "https://dl.ndl.go.jp/pid/853277",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/853277/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/853277/images/001.jpg",
+     "thumb": "ndl/853277/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/853277/R0000001",
+     "width": 2472,
+     "height": 2758,
+     "rect": [
+      329,
+      143,
+      1983,
+      2497
+     ]
+    },
+    {
+     "file": "ndl/853277/images/002.jpg",
+     "thumb": "ndl/853277/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/853277/R0000002",
+     "width": 2472,
+     "height": 2758,
+     "rect": [
+      346,
+      146,
+      1973,
+      2502
+     ]
+    },
+    {
+     "file": "ndl/853277/images/003.jpg",
+     "thumb": "ndl/853277/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/853277/R0000003",
+     "width": 2472,
+     "height": 2758,
+     "rect": [
+      326,
+      116,
+      1968,
+      2502
+     ]
+    },
+    {
+     "file": "ndl/853277/images/004.jpg",
+     "thumb": "ndl/853277/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/853277/R0000004",
+     "width": 2472,
+     "height": 2758,
+     "rect": [
+      346,
+      111,
+      1975,
+      2502
+     ]
+    },
+    {
+     "file": "ndl/853277/images/005.jpg",
+     "thumb": "ndl/853277/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/853277/R0000005",
+     "width": 2472,
+     "height": 2758,
+     "rect": [
+      349,
+      94,
+      1958,
+      2502
+     ]
+    },
+    {
+     "file": "ndl/853277/images/006.jpg",
+     "thumb": "ndl/853277/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/853277/R0000006",
+     "width": 2472,
+     "height": 2758,
+     "rect": [
+      383,
+      106,
+      1911,
+      2502
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 351,
+  "books": [
+   {
+    "book": "臨蘭亭序 (1879 年の刊本)",
+    "year": "1879",
+    "source": "https://dl.ndl.go.jp/pid/853277",
+    "holder": "国立国会図書館",
+    "count": 351,
+    "scripts": {
+     "行書": 351
+    }
+   }
+  ]
+ }
+}
